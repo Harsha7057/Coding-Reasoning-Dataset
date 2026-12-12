@@ -1,0 +1,452 @@
+[
+  {
+    "id": 1,
+    "category": "coding",
+    "subcategory": "algorithms",
+    "difficulty": "easy",
+    "prompt": "Write a Python function to check if a string is a palindrome.",
+    "solution": "def is_palindrome(s): return s == s[::-1]",
+    "explanation": "Compares the string with its reversed version using slicing."
+  },
+  {
+    "id": 2,
+    "category": "general_reasoning",
+    "subcategory": "deductive_logic",
+    "difficulty": "easy",
+    "prompt": "All mammals are warm-blooded. All whales are mammals. Are all whales warm-blooded?",
+    "solution": "Yes",
+    "explanation": "By transitive syllogism, since whales are a subset of mammals and all mammals are warm-blooded, whales must be warm-blooded."
+  },
+  {
+    "id": 3,
+    "category": "coding",
+    "subcategory": "data_structures",
+    "difficulty": "medium",
+    "prompt": "How do you find the middle element of a singly linked list in one pass?",
+    "solution": "Use two pointers (slow and fast); move slow by 1 step and fast by 2 steps until fast reaches the end.",
+    "explanation": "When the fast pointer reaches the end, the slow pointer will be at the midpoint."
+  },
+  {
+    "id": 4,
+    "category": "general_reasoning",
+    "subcategory": "math_puzzle",
+    "difficulty": "easy",
+    "prompt": "A bat and a ball cost $1.10 in total. The bat costs $1.00 more than the ball. How much does the ball cost?",
+    "solution": "$0.05",
+    "explanation": "If ball = x, bat = x + 1.00. 2x + 1.00 = 1.10 => 2x = 0.10 => x = 0.05."
+  },
+  {
+    "id": 5,
+    "category": "coding",
+    "subcategory": "complexity",
+    "difficulty": "easy",
+    "prompt": "What is the average time complexity of searching for an element in a hash table?",
+    "solution": "O(1)",
+    "explanation": "Hash functions map keys directly to bucket indices, allowing constant-time lookup on average."
+  },
+  {
+    "id": 6,
+    "category": "general_reasoning",
+    "subcategory": "lateral_thinking",
+    "difficulty": "medium",
+    "prompt": "If it takes 5 machines 5 minutes to make 5 widgets, how long would it take 100 machines to make 100 widgets?",
+    "solution": "5 minutes",
+    "explanation": "Each machine makes 1 widget in 5 minutes, so 100 machines working concurrently make 100 widgets in 5 minutes."
+  },
+  {
+    "id": 7,
+    "category": "coding",
+    "subcategory": "sql",
+    "difficulty": "easy",
+    "prompt": "Write a SQL query to find duplicate emails in a table named Users.",
+    "solution": "SELECT email FROM Users GROUP BY email HAVING COUNT(email) > 1;",
+    "explanation": "Groups records by email and filters groups having more than one occurrence."
+  },
+  {
+    "id": 8,
+    "category": "general_reasoning",
+    "subcategory": "probability",
+    "difficulty": "medium",
+    "prompt": "You flip a fair coin three times. What is the probability of getting at least two heads?",
+    "solution": "0.5 (or 4/8)",
+    "explanation": "Outcomes with >=2 heads are HHH, HHT, HTH, THH out of 8 total equally likely outcomes."
+  },
+  {
+    "id": 9,
+    "category": "coding",
+    "subcategory": "python",
+    "difficulty": "easy",
+    "prompt": "What does the 'enumerate()' function do in Python?",
+    "solution": "It adds a counter to an iterable and returns it as an enumerate object yielding (index, value) pairs.",
+    "explanation": "Useful for tracking loop indices cleanly without manual counter variables."
+  },
+  {
+    "id": 10,
+    "category": "general_reasoning",
+    "subcategory": "spatial_reasoning",
+    "difficulty": "easy",
+    "prompt": "You are facing North. You turn 90 degrees clockwise, then 180 degrees counter-clockwise. Which direction are you facing now?",
+    "solution": "West",
+    "explanation": "North + 90° clockwise = East. East + 180° counter-clockwise = West."
+  },
+  {
+    "id": 11,
+    "category": "coding",
+    "subcategory": "recursion",
+    "difficulty": "medium",
+    "prompt": "What is the base case in a recursive factorial function?",
+    "solution": "n == 0 or n == 1, returning 1.",
+    "explanation": "Prevents infinite recursion by terminating when n reaches 0 or 1."
+  },
+  {
+    "id": 12,
+    "category": "general_reasoning",
+    "subcategory": "analogies",
+    "difficulty": "easy",
+    "prompt": "Book is to Reading as Fork is to what?",
+    "solution": "Eating",
+    "explanation": "Relationship is tool/object to its primary action."
+  },
+  {
+    "id": 13,
+    "category": "coding",
+    "subcategory": "javascript",
+    "difficulty": "medium",
+    "prompt": "What is the difference between '==' and '===' in JavaScript?",
+    "solution": "'==' performs type coercion before comparison, while '===' checks strict equality without type conversion.",
+    "explanation": "Using '===' prevents unexpected truthy/falsy bugs across different data types."
+  },
+  {
+    "id": 14,
+    "category": "general_reasoning",
+    "subcategory": "word_problem",
+    "difficulty": "medium",
+    "prompt": "In a race, you overtake the person in second place. What position are you in now?",
+    "solution": "Second place",
+    "explanation": "Taking the position of the second-place runner puts you in second place, not first."
+  },
+  {
+    "id": 15,
+    "category": "coding",
+    "subcategory": "sorting",
+    "difficulty": "medium",
+    "prompt": "Which sorting algorithm has a worst-case time complexity of O(n log n) and is stable?",
+    "solution": "Merge Sort",
+    "explanation": "Merge Sort consistently divides arrays in half and merges them in order while preserving relative order of equal elements."
+  },
+  {
+    "id": 16,
+    "category": "general_reasoning",
+    "subcategory": "causal_reasoning",
+    "difficulty": "easy",
+    "prompt": "Ice cream sales and drowning incidents both rise in summer. Does eating ice cream cause drowning?",
+    "solution": "No",
+    "explanation": "Both are correlated due to a confounding variable: warm summer weather."
+  },
+  {
+    "id": 17,
+    "category": "coding",
+    "subcategory": "git",
+    "difficulty": "easy",
+    "prompt": "Which Git command creates a new branch and switches to it immediately?",
+    "solution": "git checkout -b <branch_name> (or git switch -c <branch_name>)",
+    "explanation": "Combines branch creation and checkout into a single step."
+  },
+  {
+    "id": 18,
+    "category": "general_reasoning",
+    "subcategory": "sequences",
+    "difficulty": "easy",
+    "prompt": "Find the next number in the sequence: 2, 6, 12, 20, 30, ?",
+    "solution": "42",
+    "explanation": "Differences increase by 2 each step (+4, +6, +8, +10, +12), or formula n*(n+1) for n=6."
+  },
+  {
+    "id": 19,
+    "category": "coding",
+    "subcategory": "bitwise",
+    "difficulty": "medium",
+    "prompt": "How can you check if a positive integer n is a power of two using bitwise operators?",
+    "solution": "(n > 0) and (n & (n - 1)) == 0",
+    "explanation": "Powers of two have only a single 1 bit; subtracting 1 flips all trailing bits, resulting in 0 when ANDed."
+  },
+  {
+    "id": 20,
+    "category": "general_reasoning",
+    "subcategory": "logic_grid",
+    "difficulty": "hard",
+    "prompt": "Three boxes are labeled 'Apples', 'Oranges', and 'Mixed'. All labels are wrong. You pick one fruit from 'Mixed' and get an apple. What is inside the box labeled 'Oranges'?",
+    "solution": "Mixed",
+    "explanation": "'Mixed' must be Apples. 'Oranges' cannot be Oranges (wrong label) and cannot be Apples, so it must be Mixed."
+  },
+  {
+    "id": 21,
+    "category": "coding",
+    "subcategory": "dynamic_programming",
+    "difficulty": "hard",
+    "prompt": "What are the two key properties a problem must have to be solved via Dynamic Programming?",
+    "solution": "Optimal substructure and overlapping subproblems.",
+    "explanation": "Allows caching subproblem solutions to build optimal solutions without redundant computation."
+  },
+  {
+    "id": 22,
+    "category": "general_reasoning",
+    "subcategory": "proportional_reasoning",
+    "difficulty": "easy",
+    "prompt": "If 3 cats catch 3 mice in 3 minutes, how many cats are needed to catch 100 mice in 100 minutes?",
+    "solution": "3 cats",
+    "explanation": "1 cat catches 1 mouse in 3 minutes, so in 100 minutes 1 cat catches 33.33 mice; 3 cats catch 100 mice."
+  },
+  {
+    "id": 23,
+    "category": "coding",
+    "subcategory": "networking",
+    "difficulty": "easy",
+    "prompt": "What HTTP status code indicates that a requested resource was not found?",
+    "solution": "404",
+    "explanation": "404 Not Found is the standard client error response when the server cannot find the requested URL."
+  },
+  {
+    "id": 24,
+    "category": "general_reasoning",
+    "subcategory": "set_theory",
+    "difficulty": "medium",
+    "prompt": "In a class of 30 students, 18 play soccer, 15 play basketball, and 5 play neither. How many play both?",
+    "solution": "8",
+    "explanation": "25 students play at least one sport. 18 + 15 - 25 = 8 play both."
+  },
+  {
+    "id": 25,
+    "category": "coding",
+    "subcategory": "regex",
+    "difficulty": "medium",
+    "prompt": "What does the regular expression '^\\d{3}-\\d{2}-\\d{4}$' match?",
+    "solution": "A string formatted like a US Social Security Number (e.g., 123-45-6789).",
+    "explanation": "Matches exact start-to-end pattern of 3 digits, hyphen, 2 digits, hyphen, 4 digits."
+  },
+  {
+    "id": 26,
+    "category": "general_reasoning",
+    "subcategory": "syllogism",
+    "difficulty": "medium",
+    "prompt": "Some doctors are teachers. All teachers are patient. Does it follow that some doctors are patient?",
+    "solution": "Yes",
+    "explanation": "The subset of doctors who are teachers must also possess the property of being patient."
+  },
+  {
+    "id": 27,
+    "category": "coding",
+    "subcategory": "oop",
+    "difficulty": "easy",
+    "prompt": "What is polymorphism in Object-Oriented Programming?",
+    "solution": "The ability of different classes to be treated as instances of the same parent class through a shared interface.",
+    "explanation": "Allows methods to behave differently based on the actual object type at runtime."
+  },
+  {
+    "id": 28,
+    "category": "general_reasoning",
+    "subcategory": "calendar_math",
+    "difficulty": "easy",
+    "prompt": "If today is Wednesday, what day of the week will it be 100 days from now?",
+    "solution": "Friday",
+    "explanation": "100 mod 7 = 2. Two days after Wednesday is Friday."
+  },
+  {
+    "id": 29,
+    "category": "coding",
+    "subcategory": "graphs",
+    "difficulty": "medium",
+    "prompt": "Which graph traversal algorithm is best suited for finding the shortest path in an unweighted graph?",
+    "solution": "Breadth-First Search (BFS)",
+    "explanation": "BFS explores nodes layer by layer in increasing order of distance from the source."
+  },
+  {
+    "id": 30,
+    "category": "general_reasoning",
+    "subcategory": "optimization",
+    "difficulty": "hard",
+    "prompt": "You have 8 identical-looking balls, one of which is slightly heavier. Using a balance scale, what is the minimum number of weighings needed to guarantee finding the heavy ball?",
+    "solution": "2 weighings",
+    "explanation": "Weigh 3 vs 3 first; either the heavier group of 3 or the remaining 2 can be resolved in 1 more weighing."
+  },
+  {
+    "id": 31,
+    "category": "coding",
+    "subcategory": "databases",
+    "difficulty": "medium",
+    "prompt": "What does ACID stand for in database transactions?",
+    "solution": "Atomicity, Consistency, Isolation, Durability",
+    "explanation": "These four properties guarantee reliable processing of database transactions."
+  },
+  {
+    "id": 32,
+    "category": "general_reasoning",
+    "subcategory": "truth_tellers",
+    "difficulty": "medium",
+    "prompt": "Person A says 'At least one of us is lying.' Person B says nothing. Is A telling the truth or lying?",
+    "solution": "Telling the truth (and B is lying)",
+    "explanation": "If A were lying, both would be truthful, contradicting A's statement. Thus A is truthful and B is a liar."
+  },
+  {
+    "id": 33,
+    "category": "coding",
+    "subcategory": "security",
+    "difficulty": "medium",
+    "prompt": "How do parameterized queries prevent SQL injection?",
+    "solution": "They separate SQL code from user-supplied data so input is treated strictly as literal values, not executable commands.",
+    "explanation": "The database engine compiles the SQL structure before binding parameter values."
+  },
+  {
+    "id": 34,
+    "category": "general_reasoning",
+    "subcategory": "ratios",
+    "difficulty": "easy",
+    "prompt": "A recipe requires flour and sugar in a 3:2 ratio. If you use 150g of sugar, how much flour do you need?",
+    "solution": "225g",
+    "explanation": "150 / 2 = 75g per part; 75 * 3 = 225g of flour."
+  },
+  {
+    "id": 35,
+    "category": "coding",
+    "subcategory": "concurrency",
+    "difficulty": "hard",
+    "prompt": "What is a deadlock in multithreaded programming?",
+    "solution": "A state where two or more threads are blocked forever, each waiting for a resource held by the other.",
+    "explanation": "Occurs when mutual exclusion, hold and wait, no preemption, and circular wait all hold simultaneously."
+  },
+  {
+    "id": 36,
+    "category": "general_reasoning",
+    "subcategory": "conditional_logic",
+    "difficulty": "medium",
+    "prompt": "If it rains, the ground gets wet. The ground is not wet. What can you conclude?",
+    "solution": "It did not rain.",
+    "explanation": "Valid inference by modus tollens (contrapositive: ~Q -> ~P)."
+  },
+  {
+    "id": 37,
+    "category": "coding",
+    "subcategory": "trees",
+    "difficulty": "easy",
+    "prompt": "Which traversal of a Binary Search Tree visits nodes in non-decreasing sorted order?",
+    "solution": "In-order traversal (Left, Root, Right)",
+    "explanation": "BST invariant places smaller keys left and larger keys right, so in-order visits them ascending."
+  },
+  {
+    "id": 38,
+    "category": "general_reasoning",
+    "subcategory": "estimation",
+    "difficulty": "medium",
+    "prompt": "A lily pad doubles in size every day. If it takes 48 days to cover the entire lake, how many days did it take to cover half the lake?",
+    "solution": "47 days",
+    "explanation": "Since it doubles daily, the day before full coverage (day 48) it must have covered half."
+  },
+  {
+    "id": 39,
+    "category": "coding",
+    "subcategory": "api_design",
+    "difficulty": "easy",
+    "prompt": "What makes an HTTP method idempotent?",
+    "solution": "Making multiple identical requests produces the same server state as making a single request.",
+    "explanation": "GET, PUT, and DELETE are idempotent; POST is generally not."
+  },
+  {
+    "id": 40,
+    "category": "general_reasoning",
+    "subcategory": "averaging_trap",
+    "difficulty": "medium",
+    "prompt": "You drive to a city at 60 mph and return along the same route at 40 mph. What is your average speed for the round trip?",
+    "solution": "48 mph",
+    "explanation": "Harmonic mean: 2 * 60 * 40 / (60 + 40) = 4800 / 100 = 48 mph."
+  },
+  {
+    "id": 41,
+    "category": "coding",
+    "subcategory": "memory",
+    "difficulty": "medium",
+    "prompt": "What is the primary difference between stack memory and heap memory?",
+    "solution": "Stack stores local variables and function call frames in LIFO order; heap stores dynamically allocated objects.",
+    "explanation": "Stack allocation is faster and automatically managed, whereas heap requires garbage collection or manual freeing."
+  },
+  {
+    "id": 42,
+    "category": "general_reasoning",
+    "subcategory": "pigeonhole",
+    "difficulty": "easy",
+    "prompt": "A drawer contains 10 black socks and 10 white socks. In complete darkness, how many socks must you pull out to guarantee a matching pair?",
+    "solution": "3 socks",
+    "explanation": "With 2 colors, the 3rd sock must match at least one of the first two by the Pigeonhole Principle."
+  },
+  {
+    "id": 43,
+    "category": "coding",
+    "subcategory": "strings",
+    "difficulty": "easy",
+    "prompt": "How do you check if two strings are anagrams in O(n) time?",
+    "solution": "Count character frequencies of both strings using a hash map or fixed array and compare counts.",
+    "explanation": "Avoids the O(n log n) cost of sorting both strings."
+  },
+  {
+    "id": 44,
+    "category": "general_reasoning",
+    "subcategory": "ordering",
+    "difficulty": "easy",
+    "prompt": "Alice is taller than Bob. Charlie is shorter than Bob. Who is the shortest?",
+    "solution": "Charlie",
+    "explanation": "Height order from tallest to shortest: Alice > Bob > Charlie."
+  },
+  {
+    "id": 45,
+    "category": "coding",
+    "subcategory": "functional",
+    "difficulty": "medium",
+    "prompt": "What is a pure function?",
+    "solution": "A function that always returns the same output for the same inputs and causes no side effects.",
+    "explanation": "Pure functions improve testability, predictability, and concurrency safety."
+  },
+  {
+    "id": 46,
+    "category": "general_reasoning",
+    "subcategory": "combinatorics",
+    "difficulty": "medium",
+    "prompt": "How many handshakes occur if 6 people in a room each shake hands with every other person once?",
+    "solution": "15 handshakes",
+    "explanation": "Combinations n*(n-1)/2 = 6 * 5 / 2 = 15."
+  },
+  {
+    "id": 47,
+    "category": "coding",
+    "subcategory": "binary_search",
+    "difficulty": "medium",
+    "prompt": "Why should mid be calculated as 'low + (high - low) // 2' instead of '(low + high) // 2'?",
+    "solution": "To prevent integer overflow in fixed-width integer languages.",
+    "explanation": "Adding two large positive integers can exceed the maximum representable integer value."
+  },
+  {
+    "id": 48,
+    "category": "general_reasoning",
+    "subcategory": "riddle",
+    "difficulty": "easy",
+    "prompt": "What gets wetter the more it dries?",
+    "solution": "A towel",
+    "explanation": "Wordplay on 'dries' meaning absorbing moisture from something else."
+  },
+  {
+    "id": 49,
+    "category": "coding",
+    "subcategory": "debugging",
+    "difficulty": "easy",
+    "prompt": "What is an off-by-one error?",
+    "solution": "A logic error where a loop iterates one time too many or too few, or accesses an index shifted by 1.",
+    "explanation": "Commonly caused by confusing '<' with '<=' or 0-based vs 1-based indexing."
+  },
+  {
+    "id": 50,
+    "category": "general_reasoning",
+    "subcategory": "game_theory",
+    "difficulty": "hard",
+    "prompt": "In a game where players take 1 or 2 stones from a pile of 10 and the player taking the last stone wins, how many stones should the first player take to guarantee a win?",
+    "solution": "1 stone",
+    "explanation": "Leaving 9 stones (a multiple of 3) allows the first player to always mirror the opponent to total 3 per round."
+  }
+]
